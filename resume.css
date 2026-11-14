@@ -325,8 +325,8 @@ code {
 
 @media print {
     html {
-        /* 12.7px：使内容在 2 页内收束，同时避免项目标题被分页拆开 */
-        font-size: 12.7px;
+        /* 13px：内容精简后可在 2 页内收束 */
+        font-size: 13px;
     }
 
     table,
