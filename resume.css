@@ -325,7 +325,8 @@ code {
 
 @media print {
     html {
-        font-size: 13px;
+        /* 12.7px：使内容在 2 页内收束，同时避免项目标题被分页拆开 */
+        font-size: 12.7px;
     }
 
     table,
@@ -335,6 +336,12 @@ code {
 
     pre {
         word-wrap: break-word;
+    }
+
+    /* 避免项目条目标题/技术栈与其后正文被分页拆开（orphan 标题） */
+    #write ul > li > p {
+        break-after: avoid;
+        page-break-after: avoid;
     }
 }
 
